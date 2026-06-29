@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+{% block title %}Inicio{% endblock %}
+{% block content %}
+<nav>
+    <a href="/buscar">🔍 Buscar persona</a>
+</nav>
+
+<div class="card">
+    <h2>Busca en todas las plataformas a la vez</h2>
+    <form action="/buscar" method="get">
+        <input type="text" name="q" placeholder="Nombre o cédula..." autofocus>
+        <button type="submit">Buscar</button>
+    </form>
+    <p style="font-size:0.8rem;color:#666;margin-top:8px;">
+        Buscamos en Venezuela Reporta, listas de hospitales y más — todo en un solo lugar.
+    </p>
+</div>
+
+<div class="card">
+    <h2>📱 Por WhatsApp es más rápido</h2>
+    <p>Escríbele al número de Reconecta con el nombre de quien buscas:</p>
+    <p style="margin:8px 0;padding:8px;background:#e8f5e9;border-radius:6px;font-style:italic;">
+        María González
+    </p>
+    <p>Te devolvemos los resultados de todas las plataformas en un solo mensaje.</p>
+</div>
+
+<div class="card">
+    <h2>¿Por qué Reconecta?</h2>
+    <p>Hay más de 8 plataformas de búsqueda de desaparecidos. Cada una tiene datos distintos.
+    <strong>Reconecta las busca todas a la vez</strong> para que no tengas que ir una por una.</p>
+    <div style="margin-top:8px;font-size:0.85rem;">
+        <p>📋 <strong>Venezuela Reporta</strong> — 52.000+ registros consolidados</p>
+        <p>🏥 <strong>Listas de hospitales</strong> — pacientes ingresados</p>
+        <p>🔗 Datos de: venezuelatebusca.com, desaparecidosterremotovenezuela.com, hospitalesenvenezuela.com y más</p>
+    </div>
+</div>
+
+<div class="aviso">
+    ⚠️ Información comunitaria, NO oficial. Las entradas las envía la comunidad y no están verificadas.
+    Confirma siempre por medios oficiales.<br><br>
+    Reconecta no almacena datos personales. Las búsquedas se hacen en tiempo real a las plataformas fuente.<br>
+    Fuente principal: <a href="https://venezuelareporta.org" target="_blank">venezuelareporta.org</a>
+</div>
+{% endblock %}

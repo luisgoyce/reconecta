@@ -1,0 +1,69 @@
+{% extends "base.html" %}
+{% block title %}Buscar{% endblock %}
+{% block content %}
+<nav>
+    <a href="/">← Inicio</a>
+</nav>
+
+<div class="card">
+    <h2>🔍 Buscar en todas las plataformas</h2>
+    <form action="/buscar" method="get">
+        <input type="text" name="q" value="{{ q }}" placeholder="Nombre o cédula..." autofocus>
+        <button type="submit">Buscar</button>
+    </form>
+</div>
+
+{% if q and resultados %}
+<div class="card">
+    <h2>{{ resultados|length }} resultado(s) para "{{ q }}"</h2>
+    <p style="font-size:0.8rem;color:#666;">
+        {% for f in fuentes %}
+            {% if f.ok %}{{ f.fuente }}: {{ f.total }} · {% endif %}
+        {% endfor %}
+    </p>
+</div>
+
+{% for r in resultados %}
+<div class="resultado {{ r.status or '' }}">
+    <div>
+        <span class="nombre">{{ r.nombre or r.nombre_completo or 'Sin nombre' }}</span>
+        {% set st = r.status or r.estatus or '' %}
+        <span class="estatus {{ st }}">
+            {% if st == 'buscando' %}Se busca
+            {% elif st == 'a_salvo' %}A salvo
+            {% elif st == 'encontrado' %}Encontrado/a
+            {% else %}{{ st | replace('_', ' ') }}
+            {% endif %}
+        </span>
+    </div>
+    {% if r.edad %}<div class="detalle">Edad: {{ r.edad }} años</div>{% endif %}
+    {% if r.zona %}<div class="detalle">Zona: {{ r.zona }}</div>{% endif %}
+    {% if r.ciudad %}<div class="detalle">Ciudad: {{ r.ciudad }}</div>{% endif %}
+    {% if r.ubicacion %}<div class="detalle"><strong>Ubicación: {{ r.ubicacion }}</strong></div>{% endif %}
+    {% if r.ultima_vez %}<div class="detalle">Última vez: {{ r.ultima_vez }}</div>{% endif %}
+    {% if r.get('_fuente') %}<div class="detalle" style="font-size:0.75rem;color:#888;">Fuente: {{ r._fuente }}</div>{% endif %}
+    {% if r.ficha_url %}
+        <a href="{{ r.ficha_url }}" target="_blank" style="font-size:0.85rem;color:#1b5e20;">
+            Ver ficha completa →
+        </a>
+    {% endif %}
+</div>
+{% endfor %}
+
+{% elif q %}
+<div class="card">
+    <p>No encontramos resultados para "{{ q }}" en ninguna plataforma.</p>
+    <p style="margin-top:8px;">Puedes intentar:</p>
+    <ul style="font-size:0.9rem;margin:8px 0 0 16px;">
+        <li>Buscar solo con el apellido</li>
+        <li>Buscar por cédula</li>
+        <li>Registrar en <a href="https://venezuelareporta.org/reportar" target="_blank">venezuelareporta.org</a></li>
+    </ul>
+</div>
+{% endif %}
+
+<div class="aviso" style="margin-top:12px;">
+    ⚠️ Información comunitaria, no verificada oficialmente.
+    Fuente: <a href="https://venezuelareporta.org" target="_blank">venezuelareporta.org</a>
+</div>
+{% endblock %}
