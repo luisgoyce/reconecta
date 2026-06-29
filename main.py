@@ -156,7 +156,7 @@ Buscamos en *todas las plataformas* de desaparecidos a la vez:
 
 *¿Cómo se usa?*
 
-Simplemente escribe el *nombre* o la *cédula* de la persona que buscas:
+Escribe el *nombre* o la *cédula* de la persona que buscas:
 
 _María González_
 _V-12345678_
@@ -164,8 +164,58 @@ _Busco a Pedro Pérez de Caraballeda_
 
 Te devolvemos los resultados de todas las plataformas en un solo mensaje.
 
+━━━━━━━━━━━━━━━━━━
+📋 *PLATAFORMAS DE DESAPARECIDOS*
+
+🔍 Venezuela Te Busca (74.000+ registros)
+https://venezuelatebusca.com/
+
+🔍 Venezuela Reporta (52.000+ registros)
+https://venezuelareporta.org/
+
+🔍 Desaparecidos Terremoto Venezuela
+https://desaparecidosterremotovenezuela.com/
+
+🔍 Red de Ayuda Venezuela
+https://redayudavenezuela.com/
+
+🔍 SOS Venezuela 2026
+https://sosvenezuela2026.com/
+
+🔍 Hazlo Hoy · Venezuela Ayuda
+https://terremoto.hazlohoy.org/
+
+━━━━━━━━━━━━━━━━━━
+🏥 *PERSONAS EN HOSPITALES*
+
+🏥 Hospitales en Venezuela
+https://hospitalesenvenezuela.com/
+
+🏥 Pacientes Terremoto Vzla
+https://pacientesterremotovzla.lovable.app/
+
+🏥 Localiza Pacientes (gobierno)
+https://localizapacientes.com/
+
+━━━━━━━━━━━━━━━━━━
+👶 *NIÑOS SEPARADOS*
+
+👶 Reencuentro Seguro VE
+https://reencuentroseguro.com/
+
+━━━━━━━━━━━━━━━━━━
+🗺️ *MAPAS Y REFUGIOS*
+
+🗺️ Mapa de la emergencia
+https://venezuelareporta.org/mapa
+
+🏠 Refugios Venezuela
+https://refugiosvenezuela.com/
+
+━━━━━━━━━━━━━━━━━━
 ⚠️ Información comunitaria, NO oficial. Confirma siempre por medios oficiales.
-📋 Fuentes: venezuelareporta.org, hospitalesenvenezuela.com y más."""
+
+📝 Envía un nombre para buscar en todas las plataformas a la vez."""
 
 
 # ─── Web Pública ───────────────────────────────────────────
